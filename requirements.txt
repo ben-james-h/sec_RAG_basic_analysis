@@ -1,0 +1,9 @@
+langchain
+openai
+chromadb
+pandas
+tiktoken
+pypdf
+sentence-transformers
+beautifulsoup4
+requests
